@@ -7,7 +7,11 @@ Graph_algo has one field:
 ``` 
 
 The main function in the class is:
-- **:** 
-- **:** 
-- **:** 
-- **:**  
+- **init(graph g):** Init this set of algorithms on the parameter - graph.
+- **copy():** Compute a deep copy of this graph.
+- **init(String file_name):**  Init a graph from file
+- **save(String file_name):**  Saves the graph to a file.
+- **isConnected():** Returns true if and only if there is a valid path from every node to each other node. information about Connected graph: https://en.wikipedia.org/wiki/Connectivity_(graph_theory)
+- ** shortestPathDist(int src, int dest):** returns the length of the shortest path between src to dest.
+- **shortestPath(int src, int dest):** returns the the shortest path between src to dest - as an ordered List of nodes: src--> n1-->n2-->...dest. see: https://en.wikipedia.org/wiki/Shortest_path_problem
+- **TSP(List<Integer> targets):** computes a relatively short path which visit each node in the targets List. informatiom about TSP: https://en.wikipedia.org/wiki/Travelling_salesman_problem
