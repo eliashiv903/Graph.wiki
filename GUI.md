@@ -1,1 +1,40 @@
-..
+## GUI class
+### Graphic Interface Operating Instructions:
+after running this window opens:  
+(*******************************************************)
+- To create a new node we need to click the mouse on where we want to create the node.  
+note: It is impossible to create a new node very close to an existing node.   
+By default, the keys of  new nodes will be in chronological order.   
+(******************************************************)
+- To create a new edge, click the mouse at the junction you want the edge to begin with (src) and release the mouse at the junction to which the edge will reach (dest).  
+To know where the edge starts and in which direction it will go, we will mark the edge near the beginning a light blue circle.  
+In the middle of the edge is the weight of the edge. The default weight drawing is the distance.  
+(*************************************************)  
+### In the upper right window there are two menus: "menu" , "algo": 
+### menu:  
+The menu contains the following items: savePic, clearAll, clearWayAnsAndToStringGraph, saveGraph, removeEdgeFromGraph, removeNodeFromGraph.
+ - **savePic**: Saves the image of the visual graph as an image.
+ - **clearAll**: Resets the graph so the screen will be blank after item.
+ - **clearWayAnsAndToStringGraph**: Deletes actions on the graph and displays the status of the graph.
+ -**saveGraph**: Saves the graph data in a file.
+ - **removeEdgeFromGraph**: We select two nodes by clicking on them and if there is a edge between them we will delete it
+ -**removeNodeFromGraph**: Deletes the node that is pressed on it and any edges that exit or enter it.  
+### algo:
+The algo contains the following items: isconnected, shortestPathDist, path, TSP, endTSP.
+- **isconnected**: Checks whether each node can be reached from any node in the selected graph.
+- **shortestPathDist**: Choose two points and return the shortest way between them.
+- **path**: Write down the shortest way (if there is a way) and paints it in black.
+- **TSP**: Click on any nodes you want to include in tsp, If you're done pressing endTSP. 
+- **endTSP**: Paint the road in black and write the road in order.
+
+
+
+
+
+
+
+
+
+
+
+
