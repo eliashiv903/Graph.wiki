@@ -5,12 +5,12 @@ after running this window opens:
 - To create a new node we need to click the mouse on where we want to create the node.  
 note: It is impossible to create a new node very close to an existing node.   
 By default, the keys of  new nodes will be in chronological order.   
-(******************************************************)
 - To create a new edge, click the mouse at the junction you want the edge to begin with (src) and release the mouse at the junction to which the edge will reach (dest).  
 To know where the edge starts and in which direction it will go, we will mark the edge near the beginning a light blue circle.  
 In the middle of the edge is the weight of the edge. The default weight drawing is the distance.  
 ![](https://user-images.githubusercontent.com/58138902/71718099-d5442480-2e22-11ea-8c3e-fa4c9a76f754.png)  
 ### In the upper right window there are two menus: "menu" , "algo": 
+![](https://user-images.githubusercontent.com/58138902/71770370-74a50c80-2f34-11ea-8658-c68eaf248507.png)
 ### menu:  
 The menu contains the following items: savePic, clearAll, clearWayAnsAndToStringGraph, saveGraph, removeEdgeFromGraph, removeNodeFromGraph.
  - **savePic**: Saves the image of the visual graph as an image.
