@@ -16,7 +16,7 @@ For example, the graphical interface shows us the graph visually:
 ### Sorces
 polynom - https://de.wikipedia.org/wiki/Polynom
 
-StdDraw- https://introcs.cs.princeton.edu/java/stdlib/javadoc/StdDraw.html
+Dijkstra's Algorithm - https://www.codingame.com/playgrounds/1608/shortest-paths-with-dijkstras-algorithm/dijkstras-algorithm
 
 JFrame- https://docs.oracle.com/javase/7/docs/api/javax/swing/JFrame.html
 
