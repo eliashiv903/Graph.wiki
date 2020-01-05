@@ -22,6 +22,6 @@ If there is no path, the distance is 9.99999999E8 (infinity).
   src--> n1-->n2-->...dest.  see: https://en.wikipedia.org/wiki/Shortest_path_problem  
 We use the Dijkstra's algorithm  
 If no path returns an empty array.
-- **TSP(List<Integer> targets):** computes a relatively short path which visit each node in the targets List. informatiom about problem Similar to our : https://en.wikipedia.org/wiki/Travelling_salesman_problem  
-explain about the algoritem: At each stage the road goes to the next intersection whose distance from the current intersection is the smallest, until we reach the destination.  
+- **TSP(List<Integer> targets):** computes a relatively short path which visit each node in the targets List. information about problem Similar to our : https://en.wikipedia.org/wiki/Travelling_salesman_problem  
+explain about the algoritem:Greedy algorithm- At each stage the road goes to the next intersection whose distance from the current intersection is the smallest, until we reach the destination. more  information:https://en.wikipedia.org/wiki/Greedy_algorithm
 In TSP if there is no way or the List targets  is not strongly connected in graph the function will return an empty array.
