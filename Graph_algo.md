@@ -24,4 +24,4 @@ We use the Dijkstra's algorithm
 If no path returns an empty array.
 - **TSP(List<Integer> targets):** computes a relatively short path which visit each node in the targets List. informatiom about TSP: https://en.wikipedia.org/wiki/Travelling_salesman_problem  
 explain about the algoritem: At each stage the road goes to the next intersection whose distance from the current intersection is the smallest, until we reach the destination.  
-In TSP if there is no way or the graph is not strongly connected the function will return an empty array.
+In TSP if there is no way or the List targets  is not strongly connected in graph the function will return an empty array.
