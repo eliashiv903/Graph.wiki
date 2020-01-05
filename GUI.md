@@ -9,6 +9,7 @@ By default, the keys of  new nodes will be in chronological order.
 - To create a new edge, click the mouse at the junction you want the edge to begin with (src) and release the mouse at the junction to which the edge will reach (dest).  
 To know where the edge starts and in which direction it will go, we will mark the edge near the beginning a light blue circle.  
 In the middle of the edge is the weight of the edge. The default weight drawing is the distance.  
+If the edge is bilateral then its color will be blue.
 ![](https://user-images.githubusercontent.com/58138902/71718099-d5442480-2e22-11ea-8c3e-fa4c9a76f754.png)  
 ### In the upper right window there are two menus: "menu" , "algo": 
 ![](https://user-images.githubusercontent.com/58138902/71784623-0167cd00-2ffe-11ea-90eb-3f274ff64432.png)
