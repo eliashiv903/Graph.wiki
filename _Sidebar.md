@@ -1,5 +1,6 @@
 **wiki**
 
+* [Home](https://github.com/eliashiv903/Graph/wiki)
 * [Edgedata]( https://github.com/eliashiv903/Graph/wiki/Edgedata)
 * [Nodedata](https://github.com/eliashiv903/Graph/wiki/Nodedata)
 * [DGraph](https://github.com/eliashiv903/Graph/wiki/DGraph)
