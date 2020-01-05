@@ -18,7 +18,7 @@ We use the Dijkstra's algorithm
 explain how the algoritem work: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm.  
 If there is no path, the distance is 9.99999999E8 (infinity).  
 
-- **shortestPath(int src, int dest):** returns the the shortest path between src to dest - as an ordered List of nodes:   
+- **shortestPath(int src, int dest):** returns the shortest path between src to dest - as an ordered List of nodes:   
   src--> n1-->n2-->...dest.  see: https://en.wikipedia.org/wiki/Shortest_path_problem  
 We use the Dijkstra's algorithm  
 If no path returns an empty array.
