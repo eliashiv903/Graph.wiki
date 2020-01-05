@@ -11,7 +11,8 @@ The main function in the class is:
 - **copy():** Compute a deep copy of this graph.
 - **init(String file_name):**  Init a graph from file.
 - **save(String file_name):**  Saves the graph to a file .
-- **isConnected():** Returns true if and only if there is a valid path from every node to each other node. information about Connected graph: https://en.wikipedia.org/wiki/Connectivity_(graph_theory)
+- **isConnected():** Returns true if and only if there is a valid path from every node to each other node. information about Connected graph: https://en.wikipedia.org/wiki/Connectivity_(graph_theory)  
+How the algorithm works: Takes a node and marks it and begins to advance from it to any other node it can reach and indicates it has reached it. When he finishes, he checks to see if all the nodes are really marked. And so it goes over every node.  
 - **shortestPathDist(int src, int dest):** returns the length of the shortest path between src to dest.  
 We use the Dijkstra's algorithm  
 explain how the algoritem work: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm.  
