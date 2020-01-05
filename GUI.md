@@ -20,7 +20,7 @@ The menu contains the following items: savePic, clearAll, clearWay,DataGraphToSt
  - **DataGraphToString**: displays the status of the graph
  -**saveGraph**: Saves the graph data in a file.
  - **removeEdgeFromGraph**: We select two nodes by clicking on them and if there is a edge between them we will delete it
- -**removeNodeFromGraph**: Deletes the node that is pressed on it and any edges that exit or enter it.  
+ - **removeNodeFromGraph**: Deletes the node that is pressed on it and any edges that exit or enter it.  
  - **toGoBackOneClick**: Repeats one step back about the graph.
 ### algo:
 The algo contains the following items: isconnected, shortestPathDist, path, TSP, endTSP.
